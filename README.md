@@ -157,7 +157,7 @@ Everything in this repository was built during the hackathon sprint (14–16 Dec
 | --- | --- |
 | Paschal Kisha | Product & build |
 | Prince Betiang | User experience and interface design |
-| _Third member: name to be added_ | _Role_ |
+| Daniel Odey | Marketing manager |
 
 ### AI tools used
 | Tool | What we used it for |
