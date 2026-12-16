@@ -71,7 +71,7 @@ export default function HarvestDetail() {
             <Avatar name={harvest.farmer?.farm_name} />
             <div>
               <p className="font-semibold text-ink-900">{harvest.farmer?.farm_name}</p>
-              <p className="text-sm text-ink-600">{harvest.farmer?.location}, {harvestTiming(harvest).toLowerCase()}</p>
+              <p className="text-sm text-ink-600">{harvest.farmer?.location}, {harvestTiming(harvest).replace(/^./, (c) => c.toLowerCase())}</p>
             </div>
           </div>
           <div className="mt-3 flex flex-wrap gap-2">
