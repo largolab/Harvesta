@@ -45,6 +45,9 @@ export const NEXT_ACTION_LABEL = {
 }
 
 export const COLLECTION_HUBS = [
+  'Calabar hub, Watt Market',
+  'Calabar hub, Marian Market',
+  'Calabar South hub, Atekong',
   'Lekki hub, Shop 4, Admiralty Way',
   'Ikeja hub, Allen Avenue',
   'Surulere hub, Adeniran Ogunsanya',

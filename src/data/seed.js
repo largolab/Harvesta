@@ -11,7 +11,7 @@ const daysFromToday = (n) => {
 const hoursAgo = (h) => new Date(Date.now() - h * 3600_000).toISOString()
 
 export const DEMO_ACCOUNTS = [
-  { id: 'u-adaeze', label: 'Adaeze Okonkwo', role: 'household', phone: '2348012345678', note: 'Household · Lekki, Lagos' },
+  { id: 'u-adaeze', label: 'Adaeze Okonkwo', role: 'household', phone: '2348012345678', note: 'Household · State Housing, Calabar' },
   { id: 'u-musa', label: 'Musa Okafor', role: 'farmer', phone: '2348031234567', note: 'Farmer · Musa Okafor Farms, Kaduna' },
   { id: 'u-ruth', label: 'Ruth Adeyemi', role: 'farmer', phone: '2348052223344', note: 'Farmer · Ruth Adeyemi Farm, Oyo' },
   { id: 'u-admin', label: 'Harvesta Admin', role: 'admin', phone: '2348000000000', note: 'Admin · platform team' },
@@ -19,9 +19,9 @@ export const DEMO_ACCOUNTS = [
 
 export function buildSeed() {
   const profiles = [
-    { id: 'u-adaeze', full_name: 'Adaeze Okonkwo', phone: '2348012345678', role: 'household', location: 'Lekki, Lagos', created_at: hoursAgo(24 * 30) },
+    { id: 'u-adaeze', full_name: 'Adaeze Okonkwo', phone: '2348012345678', role: 'household', location: 'State Housing, Calabar', created_at: hoursAgo(24 * 30) },
     { id: 'u-bisi', full_name: 'Bisi Adeyemi', phone: '2348021110001', role: 'household', location: 'Ibadan, Oyo', created_at: hoursAgo(24 * 20) },
-    { id: 'u-ngozi', full_name: 'Ngozi Eze', phone: '2348021110002', role: 'household', location: 'Lekki, Lagos', created_at: hoursAgo(24 * 18) },
+    { id: 'u-ngozi', full_name: 'Ngozi Eze', phone: '2348021110002', role: 'household', location: 'Marian, Calabar', created_at: hoursAgo(24 * 18) },
     { id: 'u-tunde', full_name: 'Tunde Bakare', phone: '2348021110003', role: 'household', location: 'Surulere, Lagos', created_at: hoursAgo(24 * 12) },
     { id: 'u-chinedu', full_name: 'Chinedu Obi', phone: '2348021110004', role: 'household', location: 'Ikeja, Lagos', created_at: hoursAgo(24 * 9) },
     { id: 'u-ada', full_name: 'Ada Nwankwo', phone: '2348021110005', role: 'household', location: 'Wuse, Abuja', created_at: hoursAgo(24 * 4) },
@@ -32,6 +32,7 @@ export function buildSeed() {
     { id: 'u-adamu', full_name: 'Adamu Bello', phone: '2348085556677', role: 'farmer', location: 'Gombe, Gombe', created_at: hoursAgo(24 * 40) },
     { id: 'u-kano', full_name: 'Hauwa Sani', phone: '2348096667788', role: 'farmer', location: 'Kano, Kano', created_at: hoursAgo(14 / 60) },
     { id: 'u-ifeoma', full_name: 'Ifeoma Nnaji', phone: '2348107778899', role: 'farmer', location: 'Nsukka, Enugu', created_at: hoursAgo(5) },
+    { id: 'u-ekpo', full_name: 'Bassey Ekpo', phone: '2348118889900', role: 'farmer', location: 'Ogoja, Cross River', created_at: hoursAgo(24 * 35) },
     { id: 'u-admin', full_name: 'Harvesta Admin', phone: '2348000000000', role: 'admin', location: 'Lagos', created_at: hoursAgo(24 * 90) },
   ]
 
@@ -41,6 +42,7 @@ export function buildSeed() {
     { id: 'f-ibe', profile_id: 'u-ibe', farm_name: 'Ibe Gardens', location: 'Benin City, Edo State', bio: 'Plantain, ugu and cassava from a cooperative of 12 smallholders.', verification_status: 'verified', created_at: hoursAgo(24 * 50) },
     { id: 'f-gambo', profile_id: 'u-gambo', farm_name: 'Gambo Yam Collective', location: 'Zaki Biam, Benue State', bio: 'Benue white yam, harvested and sorted by tuber size.', verification_status: 'verified', created_at: hoursAgo(24 * 45) },
     { id: 'f-adamu', profile_id: 'u-adamu', farm_name: 'Adamu Bello Farms', location: 'Gombe, Gombe State', bio: 'Honey beans and red onions from the Gombe savannah.', verification_status: 'verified', created_at: hoursAgo(24 * 40) },
+    { id: 'f-ekpo', profile_id: 'u-ekpo', farm_name: 'Ekpo Family Farms', location: 'Ogoja, Cross River State', bio: 'Rice and cassava farm near Ogoja, processing our own garri. Ships to Calabar weekly.', verification_status: 'verified', created_at: hoursAgo(24 * 35) },
     { id: 'f-kano', profile_id: 'u-kano', farm_name: 'Kano Greens Co-op', location: 'Kano, Kano State', bio: 'Women-led vegetable cooperative supplying northern markets.', verification_status: 'pending', created_at: hoursAgo(14 / 60) },
     { id: 'f-ifeoma', profile_id: 'u-ifeoma', farm_name: 'Ifeoma Farms', location: 'Nsukka, Enugu State', bio: 'Cassava and garri processing.', verification_status: 'pending', created_at: hoursAgo(5) },
   ]
@@ -57,6 +59,8 @@ export function buildSeed() {
     h({ id: 'h-plantain', farmer_id: 'f-ibe', crop_name: 'Green plantain bunches', category: 'fruits', unit: 'bunch', unit_size: 'large', quantity_total: 40, price_per_unit: 18000, harvest_date: daysFromToday(6), description: 'Mature green plantain bunches, about 25 to 30 fingers each.' }),
     h({ id: 'h-pepper-mix', farmer_id: 'f-ruth', crop_name: 'Tomato and pepper mix basket', category: 'vegetables', unit: 'basket', unit_size: '18kg', quantity_total: 30, price_per_unit: 25000, harvest_date: daysFromToday(9), image_url: '/images/hero-basket.jpg', description: 'Roma tomatoes with green and red bell peppers: a ready stew base for the month.' }),
     h({ id: 'h-atarodo', farmer_id: 'f-ruth', crop_name: 'Scotch bonnet (ata rodo)', category: 'vegetables', unit: 'bag', unit_size: '10kg', quantity_total: 20, price_per_unit: 32000, harvest_date: daysFromToday(16), description: 'Hot, fragrant scotch bonnet peppers. Dries well for storage.' }),
+    h({ id: 'h-ogoja-rice', farmer_id: 'f-ekpo', crop_name: 'Ogoja local rice', category: 'grains', unit: 'bag', unit_size: '50kg', quantity_total: 40, price_per_unit: 52000, harvest_date: daysFromToday(8), description: 'Locally grown and parboiled rice from Ogoja, destoned before bagging.' }),
+    h({ id: 'h-garri', farmer_id: 'f-ekpo', crop_name: 'White garri', category: 'tubers', unit: 'bag', unit_size: '50kg', quantity_total: 35, price_per_unit: 42000, harvest_date: daysFromToday(-2), description: 'Fine, dry white garri processed on the farm from fresh cassava.' }),
     h({ id: 'h-spinach', farmer_id: 'f-kano', crop_name: 'Ugu and spinach bundles', category: 'vegetables', unit: 'bundle', unit_size: '1kg', quantity_total: 200, price_per_unit: 1500, harvest_date: daysFromToday(9), status: 'pending_review', created_at: hoursAgo(2), description: 'Mixed ugu and green spinach (efo tete).' }),
   ]
 
@@ -84,17 +88,18 @@ export function buildSeed() {
     if (!['declined', 'cancelled'].includes(status)) harvest.quantity_reserved += qty
   }
 
-  addOrder({ household: 'u-adaeze', harvestId: 'h-rice', qty: 1, status: 'delivered', fulfilment: 'delivery', place: 'Ikeja, Lagos', ageH: 24 * 6 })
+  addOrder({ household: 'u-adaeze', harvestId: 'h-rice', qty: 1, status: 'delivered', fulfilment: 'delivery', place: 'State Housing, Calabar', ageH: 24 * 6 })
   addOrder({ household: 'u-chinedu', harvestId: 'h-rice', qty: 2, status: 'confirmed', fulfilment: 'collection', place: 'Ikeja hub, Allen Avenue', ageH: 30 })
   addOrder({ household: 'u-bisi', harvestId: 'h-rice', qty: 3, status: 'harvesting', fulfilment: 'delivery', place: 'Bodija, Ibadan', ageH: 50 })
   addOrder({ household: 'u-ada', harvestId: 'h-maize', qty: 1, status: 'reserved', fulfilment: 'delivery', place: 'Wuse, Abuja', ageH: 3 })
   addOrder({ household: 'u-tunde', harvestId: 'h-rice', qty: 2, status: 'reserved', fulfilment: 'collection', place: 'Surulere hub, Adeniran Ogunsanya', ageH: 1 })
-  addOrder({ household: 'u-ngozi', harvestId: 'h-plantain', qty: 3, status: 'confirmed', fulfilment: 'delivery', place: 'Lekki, Lagos', ageH: 20 })
+  addOrder({ household: 'u-ngozi', harvestId: 'h-plantain', qty: 3, status: 'confirmed', fulfilment: 'delivery', place: 'Marian, Calabar', ageH: 20 })
   addOrder({ household: 'u-bisi', harvestId: 'h-tomato', qty: 2, status: 'reserved', fulfilment: 'collection', place: 'Ibadan hub, Ring Road', ageH: 2 })
   addOrder({ household: 'u-tunde', harvestId: 'h-ugu', qty: 20, status: 'packed', fulfilment: 'collection', place: 'Surulere hub, Adeniran Ogunsanya', ageH: 26 })
   addOrder({ household: 'u-chinedu', harvestId: 'h-tomato', qty: 4, status: 'declined', fulfilment: 'delivery', place: 'Ikeja, Lagos', ageH: 40 })
-  addOrder({ household: 'u-ngozi', harvestId: 'h-pepper-mix', qty: 2, status: 'confirmed', fulfilment: 'delivery', place: 'Lekki, Lagos', ageH: 28 })
+  addOrder({ household: 'u-ngozi', harvestId: 'h-pepper-mix', qty: 2, status: 'confirmed', fulfilment: 'delivery', place: 'Marian, Calabar', ageH: 28 })
   addOrder({ household: 'u-tunde', harvestId: 'h-pepper-mix', qty: 4, status: 'reserved', fulfilment: 'collection', place: 'Surulere hub, Adeniran Ogunsanya', ageH: 5 })
+  addOrder({ household: 'u-ngozi', harvestId: 'h-ogoja-rice', qty: 2, status: 'confirmed', fulfilment: 'collection', place: 'Calabar hub, Marian Market', ageH: 18 })
   addOrder({ household: 'u-ada', harvestId: 'h-atarodo', qty: 1, status: 'confirmed', fulfilment: 'delivery', place: 'Wuse, Abuja', ageH: 70 })
 
   const baskets = [

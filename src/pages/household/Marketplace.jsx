@@ -48,7 +48,7 @@ export default function Marketplace() {
         <input
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          placeholder="Search rice, yams, tomatoes, Kaduna…"
+          placeholder="Search rice, garri, tomatoes, Ogoja…"
           aria-label="Search harvests"
           className="h-12 w-full rounded-full bg-white pl-12 pr-11 text-[15px] outline-none ring-forest-700/20 placeholder:text-ink-400 focus:ring-2"
         />

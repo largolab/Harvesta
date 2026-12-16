@@ -13,7 +13,7 @@ const schema = z.object({
   role: z.enum(['household', 'farmer']),
   full_name: z.string().trim().min(3, 'Enter your full name'),
   phone: z.string().refine((v) => normalisePhone(v).length === 13, 'Enter a valid Nigerian phone number, e.g. 0801 234 5678'),
-  location: z.string().trim().min(3, 'Enter your area and state, e.g. Lekki, Lagos'),
+  location: z.string().trim().min(3, 'Enter your area and city, e.g. State Housing, Calabar'),
   farm_name: z.string().optional(),
   password: z.string().min(6, 'Use at least 6 characters'),
 }).refine((v) => v.role !== 'farmer' || (v.farm_name || '').trim().length >= 3, { path: ['farm_name'], message: 'Enter your farm name' })
@@ -67,7 +67,7 @@ export default function Register() {
           </Field>
         )}
         <Field label={role === 'farmer' ? 'Farm location' : 'Delivery area'} error={errors.location?.message} htmlFor="location">
-          <input id="location" className={inputClass} placeholder={role === 'farmer' ? 'e.g. Zaria, Kaduna State' : 'e.g. Lekki, Lagos'} {...register('location')} />
+          <input id="location" className={inputClass} placeholder={role === 'farmer' ? 'e.g. Ogoja, Cross River State' : 'e.g. State Housing, Calabar'} {...register('location')} />
         </Field>
         <Field label="Password" error={errors.password?.message} htmlFor="password">
           <input id="password" type="password" autoComplete="new-password" className={inputClass} {...register('password')} />

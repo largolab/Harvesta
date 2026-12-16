@@ -64,7 +64,7 @@ Use **Switch demo account** (top bar) or the one-tap buttons on the sign-in page
 
 | Account | Role | Phone | Password |
 | --- | --- | --- | --- |
-| Adaeze Okonkwo | Household | 0801 234 5678 | harvesta123 |
+| Adaeze Okonkwo | Household (State Housing, Calabar) | 0801 234 5678 | harvesta123 |
 | Musa Okafor | Farmer, Musa Okafor Farms (Kaduna) | 0803 123 4567 | harvesta123 |
 | Ruth Adeyemi | Farmer, Ruth Adeyemi Farm (Oyo) | 0805 222 3344 | harvesta123 |
 | Harvesta Admin | Admin | 0800 000 0000 | harvesta123 |

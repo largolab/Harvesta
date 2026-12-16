@@ -4,10 +4,10 @@
 
 begin;
 
-delete from auth.users where email like '%@harvesta.example.com' and id in (md5('u-adaeze')::uuid, md5('u-bisi')::uuid, md5('u-ngozi')::uuid, md5('u-tunde')::uuid, md5('u-chinedu')::uuid, md5('u-ada')::uuid, md5('u-musa')::uuid, md5('u-ruth')::uuid, md5('u-ibe')::uuid, md5('u-gambo')::uuid, md5('u-adamu')::uuid, md5('u-kano')::uuid, md5('u-ifeoma')::uuid, md5('u-admin')::uuid);
+delete from auth.users where email like '%@harvesta.example.com' and id in (md5('u-adaeze')::uuid, md5('u-bisi')::uuid, md5('u-ngozi')::uuid, md5('u-tunde')::uuid, md5('u-chinedu')::uuid, md5('u-ada')::uuid, md5('u-musa')::uuid, md5('u-ruth')::uuid, md5('u-ibe')::uuid, md5('u-gambo')::uuid, md5('u-adamu')::uuid, md5('u-kano')::uuid, md5('u-ifeoma')::uuid, md5('u-ekpo')::uuid, md5('u-admin')::uuid);
 
 insert into auth.users (instance_id, id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at, confirmation_token, email_change, email_change_token_new, recovery_token)
-values ('00000000-0000-0000-0000-000000000000', md5('u-adaeze')::uuid, 'authenticated', 'authenticated', 'p2348012345678@harvesta.example.com', crypt('harvesta123', gen_salt('bf')), now(), '{"provider":"email","providers":["email"]}', '{"full_name":"Adaeze Okonkwo","phone":"2348012345678","role":"household","location":"Lekki, Lagos"}'::jsonb, now() - interval '43200 minutes', now(), '', '', '', '');
+values ('00000000-0000-0000-0000-000000000000', md5('u-adaeze')::uuid, 'authenticated', 'authenticated', 'p2348012345678@harvesta.example.com', crypt('harvesta123', gen_salt('bf')), now(), '{"provider":"email","providers":["email"]}', '{"full_name":"Adaeze Okonkwo","phone":"2348012345678","role":"household","location":"State Housing, Calabar"}'::jsonb, now() - interval '43200 minutes', now(), '', '', '', '');
 insert into auth.identities (id, user_id, provider_id, identity_data, provider, last_sign_in_at, created_at, updated_at)
 values (gen_random_uuid(), md5('u-adaeze')::uuid, md5('u-adaeze')::uuid::text, jsonb_build_object('sub', md5('u-adaeze')::uuid::text, 'email', 'p2348012345678@harvesta.example.com', 'email_verified', true), 'email', now(), now(), now());
 insert into auth.users (instance_id, id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at, confirmation_token, email_change, email_change_token_new, recovery_token)
@@ -15,7 +15,7 @@ values ('00000000-0000-0000-0000-000000000000', md5('u-bisi')::uuid, 'authentica
 insert into auth.identities (id, user_id, provider_id, identity_data, provider, last_sign_in_at, created_at, updated_at)
 values (gen_random_uuid(), md5('u-bisi')::uuid, md5('u-bisi')::uuid::text, jsonb_build_object('sub', md5('u-bisi')::uuid::text, 'email', 'p2348021110001@harvesta.example.com', 'email_verified', true), 'email', now(), now(), now());
 insert into auth.users (instance_id, id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at, confirmation_token, email_change, email_change_token_new, recovery_token)
-values ('00000000-0000-0000-0000-000000000000', md5('u-ngozi')::uuid, 'authenticated', 'authenticated', 'p2348021110002@harvesta.example.com', crypt('harvesta123', gen_salt('bf')), now(), '{"provider":"email","providers":["email"]}', '{"full_name":"Ngozi Eze","phone":"2348021110002","role":"household","location":"Lekki, Lagos"}'::jsonb, now() - interval '25920 minutes', now(), '', '', '', '');
+values ('00000000-0000-0000-0000-000000000000', md5('u-ngozi')::uuid, 'authenticated', 'authenticated', 'p2348021110002@harvesta.example.com', crypt('harvesta123', gen_salt('bf')), now(), '{"provider":"email","providers":["email"]}', '{"full_name":"Ngozi Eze","phone":"2348021110002","role":"household","location":"Marian, Calabar"}'::jsonb, now() - interval '25920 minutes', now(), '', '', '', '');
 insert into auth.identities (id, user_id, provider_id, identity_data, provider, last_sign_in_at, created_at, updated_at)
 values (gen_random_uuid(), md5('u-ngozi')::uuid, md5('u-ngozi')::uuid::text, jsonb_build_object('sub', md5('u-ngozi')::uuid::text, 'email', 'p2348021110002@harvesta.example.com', 'email_verified', true), 'email', now(), now(), now());
 insert into auth.users (instance_id, id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at, confirmation_token, email_change, email_change_token_new, recovery_token)
@@ -59,6 +59,10 @@ values ('00000000-0000-0000-0000-000000000000', md5('u-ifeoma')::uuid, 'authenti
 insert into auth.identities (id, user_id, provider_id, identity_data, provider, last_sign_in_at, created_at, updated_at)
 values (gen_random_uuid(), md5('u-ifeoma')::uuid, md5('u-ifeoma')::uuid::text, jsonb_build_object('sub', md5('u-ifeoma')::uuid::text, 'email', 'p2348107778899@harvesta.example.com', 'email_verified', true), 'email', now(), now(), now());
 insert into auth.users (instance_id, id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at, confirmation_token, email_change, email_change_token_new, recovery_token)
+values ('00000000-0000-0000-0000-000000000000', md5('u-ekpo')::uuid, 'authenticated', 'authenticated', 'p2348118889900@harvesta.example.com', crypt('harvesta123', gen_salt('bf')), now(), '{"provider":"email","providers":["email"]}', '{"full_name":"Bassey Ekpo","phone":"2348118889900","role":"farmer","location":"Ogoja, Cross River","farm_name":"Ekpo Family Farms"}'::jsonb, now() - interval '50400 minutes', now(), '', '', '', '');
+insert into auth.identities (id, user_id, provider_id, identity_data, provider, last_sign_in_at, created_at, updated_at)
+values (gen_random_uuid(), md5('u-ekpo')::uuid, md5('u-ekpo')::uuid::text, jsonb_build_object('sub', md5('u-ekpo')::uuid::text, 'email', 'p2348118889900@harvesta.example.com', 'email_verified', true), 'email', now(), now(), now());
+insert into auth.users (instance_id, id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at, confirmation_token, email_change, email_change_token_new, recovery_token)
 values ('00000000-0000-0000-0000-000000000000', md5('u-admin')::uuid, 'authenticated', 'authenticated', 'p2348000000000@harvesta.example.com', crypt('harvesta123', gen_salt('bf')), now(), '{"provider":"email","providers":["email"]}', '{"full_name":"Harvesta Admin","phone":"2348000000000","role":"household","location":"Lagos"}'::jsonb, now() - interval '129600 minutes', now(), '', '', '', '');
 insert into auth.identities (id, user_id, provider_id, identity_data, provider, last_sign_in_at, created_at, updated_at)
 values (gen_random_uuid(), md5('u-admin')::uuid, md5('u-admin')::uuid::text, jsonb_build_object('sub', md5('u-admin')::uuid::text, 'email', 'p2348000000000@harvesta.example.com', 'email_verified', true), 'email', now(), now(), now());
@@ -71,6 +75,7 @@ update public.farmers set id = md5('f-ruth')::uuid, bio = 'Tomatoes, peppers and
 update public.farmers set id = md5('f-ibe')::uuid, bio = 'Plantain, ugu and cassava from a cooperative of 12 smallholders.', location = 'Benin City, Edo State', verification_status = 'verified', created_at = now() - interval '72000 minutes' where profile_id = md5('u-ibe')::uuid;
 update public.farmers set id = md5('f-gambo')::uuid, bio = 'Benue white yam, harvested and sorted by tuber size.', location = 'Zaki Biam, Benue State', verification_status = 'verified', created_at = now() - interval '64800 minutes' where profile_id = md5('u-gambo')::uuid;
 update public.farmers set id = md5('f-adamu')::uuid, bio = 'Honey beans and red onions from the Gombe savannah.', location = 'Gombe, Gombe State', verification_status = 'verified', created_at = now() - interval '57600 minutes' where profile_id = md5('u-adamu')::uuid;
+update public.farmers set id = md5('f-ekpo')::uuid, bio = 'Rice and cassava farm near Ogoja, processing our own garri. Ships to Calabar weekly.', location = 'Ogoja, Cross River State', verification_status = 'verified', created_at = now() - interval '50400 minutes' where profile_id = md5('u-ekpo')::uuid;
 update public.farmers set id = md5('f-kano')::uuid, bio = 'Women-led vegetable cooperative supplying northern markets.', location = 'Kano, Kano State', verification_status = 'pending', created_at = now() - interval '14 minutes' where profile_id = md5('u-kano')::uuid;
 update public.farmers set id = md5('f-ifeoma')::uuid, bio = 'Cassava and garri processing.', location = 'Nsukka, Enugu State', verification_status = 'pending', created_at = now() - interval '300 minutes' where profile_id = md5('u-ifeoma')::uuid;
 
@@ -96,9 +101,13 @@ values (md5('h-pepper-mix')::uuid, md5('f-ruth')::uuid, 'Tomato and pepper mix b
 insert into public.harvests (id, farmer_id, crop_name, category, unit, unit_size, quantity_total, quantity_reserved, price_per_unit, harvest_date, image_url, description, status, created_at)
 values (md5('h-atarodo')::uuid, md5('f-ruth')::uuid, 'Scotch bonnet (ata rodo)', 'vegetables', 'bag', '10kg', 20, 1, 32000, current_date + 16, '', 'Hot, fragrant scotch bonnet peppers. Dries well for storage.', 'approved', now() - interval '14400 minutes');
 insert into public.harvests (id, farmer_id, crop_name, category, unit, unit_size, quantity_total, quantity_reserved, price_per_unit, harvest_date, image_url, description, status, created_at)
+values (md5('h-ogoja-rice')::uuid, md5('f-ekpo')::uuid, 'Ogoja local rice', 'grains', 'bag', '50kg', 40, 2, 52000, current_date + 8, '', 'Locally grown and parboiled rice from Ogoja, destoned before bagging.', 'approved', now() - interval '14400 minutes');
+insert into public.harvests (id, farmer_id, crop_name, category, unit, unit_size, quantity_total, quantity_reserved, price_per_unit, harvest_date, image_url, description, status, created_at)
+values (md5('h-garri')::uuid, md5('f-ekpo')::uuid, 'White garri', 'tubers', 'bag', '50kg', 35, 0, 42000, current_date + -2, '', 'Fine, dry white garri processed on the farm from fresh cassava.', 'approved', now() - interval '14400 minutes');
+insert into public.harvests (id, farmer_id, crop_name, category, unit, unit_size, quantity_total, quantity_reserved, price_per_unit, harvest_date, image_url, description, status, created_at)
 values (md5('h-spinach')::uuid, md5('f-kano')::uuid, 'Ugu and spinach bundles', 'vegetables', 'bundle', '1kg', 200, 0, 1500, current_date + 9, '', 'Mixed ugu and green spinach (efo tete).', 'pending_review', now() - interval '120 minutes');
 insert into public.orders (id, code, household_id, household_name, household_location, farmer_id, total_amount, status, fulfilment, fulfilment_detail, note, created_at, updated_at)
-values (md5('o-2031')::uuid, 'HV-2031', md5('u-adaeze')::uuid, 'Adaeze Okonkwo', 'Lekki, Lagos', md5('f-musa')::uuid, 48000, 'delivered', 'delivery', 'Ikeja, Lagos', '', now() - interval '8640 minutes', now() - interval '8640 minutes');
+values (md5('o-2031')::uuid, 'HV-2031', md5('u-adaeze')::uuid, 'Adaeze Okonkwo', 'State Housing, Calabar', md5('f-musa')::uuid, 48000, 'delivered', 'delivery', 'State Housing, Calabar', '', now() - interval '8640 minutes', now() - interval '8640 minutes');
 insert into public.orders (id, code, household_id, household_name, household_location, farmer_id, total_amount, status, fulfilment, fulfilment_detail, note, created_at, updated_at)
 values (md5('o-2032')::uuid, 'HV-2032', md5('u-chinedu')::uuid, 'Chinedu Obi', 'Ikeja, Lagos', md5('f-musa')::uuid, 96000, 'confirmed', 'collection', 'Ikeja hub, Allen Avenue', '', now() - interval '1800 minutes', now() - interval '1800 minutes');
 insert into public.orders (id, code, household_id, household_name, household_location, farmer_id, total_amount, status, fulfilment, fulfilment_detail, note, created_at, updated_at)
@@ -108,7 +117,7 @@ values (md5('o-2034')::uuid, 'HV-2034', md5('u-ada')::uuid, 'Ada Nwankwo', 'Wuse
 insert into public.orders (id, code, household_id, household_name, household_location, farmer_id, total_amount, status, fulfilment, fulfilment_detail, note, created_at, updated_at)
 values (md5('o-2035')::uuid, 'HV-2035', md5('u-tunde')::uuid, 'Tunde Bakare', 'Surulere, Lagos', md5('f-musa')::uuid, 96000, 'reserved', 'collection', 'Surulere hub, Adeniran Ogunsanya', '', now() - interval '60 minutes', now() - interval '60 minutes');
 insert into public.orders (id, code, household_id, household_name, household_location, farmer_id, total_amount, status, fulfilment, fulfilment_detail, note, created_at, updated_at)
-values (md5('o-2036')::uuid, 'HV-2036', md5('u-ngozi')::uuid, 'Ngozi Eze', 'Lekki, Lagos', md5('f-ibe')::uuid, 54000, 'confirmed', 'delivery', 'Lekki, Lagos', '', now() - interval '1200 minutes', now() - interval '1200 minutes');
+values (md5('o-2036')::uuid, 'HV-2036', md5('u-ngozi')::uuid, 'Ngozi Eze', 'Marian, Calabar', md5('f-ibe')::uuid, 54000, 'confirmed', 'delivery', 'Marian, Calabar', '', now() - interval '1200 minutes', now() - interval '1200 minutes');
 insert into public.orders (id, code, household_id, household_name, household_location, farmer_id, total_amount, status, fulfilment, fulfilment_detail, note, created_at, updated_at)
 values (md5('o-2037')::uuid, 'HV-2037', md5('u-bisi')::uuid, 'Bisi Adeyemi', 'Ibadan, Oyo', md5('f-ruth')::uuid, 45000, 'reserved', 'collection', 'Ibadan hub, Ring Road', '', now() - interval '120 minutes', now() - interval '120 minutes');
 insert into public.orders (id, code, household_id, household_name, household_location, farmer_id, total_amount, status, fulfilment, fulfilment_detail, note, created_at, updated_at)
@@ -116,11 +125,13 @@ values (md5('o-2038')::uuid, 'HV-2038', md5('u-tunde')::uuid, 'Tunde Bakare', 'S
 insert into public.orders (id, code, household_id, household_name, household_location, farmer_id, total_amount, status, fulfilment, fulfilment_detail, note, created_at, updated_at)
 values (md5('o-2039')::uuid, 'HV-2039', md5('u-chinedu')::uuid, 'Chinedu Obi', 'Ikeja, Lagos', md5('f-ruth')::uuid, 90000, 'declined', 'delivery', 'Ikeja, Lagos', '', now() - interval '2400 minutes', now() - interval '2400 minutes');
 insert into public.orders (id, code, household_id, household_name, household_location, farmer_id, total_amount, status, fulfilment, fulfilment_detail, note, created_at, updated_at)
-values (md5('o-2040')::uuid, 'HV-2040', md5('u-ngozi')::uuid, 'Ngozi Eze', 'Lekki, Lagos', md5('f-ruth')::uuid, 50000, 'confirmed', 'delivery', 'Lekki, Lagos', '', now() - interval '1680 minutes', now() - interval '1680 minutes');
+values (md5('o-2040')::uuid, 'HV-2040', md5('u-ngozi')::uuid, 'Ngozi Eze', 'Marian, Calabar', md5('f-ruth')::uuid, 50000, 'confirmed', 'delivery', 'Marian, Calabar', '', now() - interval '1680 minutes', now() - interval '1680 minutes');
 insert into public.orders (id, code, household_id, household_name, household_location, farmer_id, total_amount, status, fulfilment, fulfilment_detail, note, created_at, updated_at)
 values (md5('o-2041')::uuid, 'HV-2041', md5('u-tunde')::uuid, 'Tunde Bakare', 'Surulere, Lagos', md5('f-ruth')::uuid, 100000, 'reserved', 'collection', 'Surulere hub, Adeniran Ogunsanya', '', now() - interval '300 minutes', now() - interval '300 minutes');
 insert into public.orders (id, code, household_id, household_name, household_location, farmer_id, total_amount, status, fulfilment, fulfilment_detail, note, created_at, updated_at)
-values (md5('o-2042')::uuid, 'HV-2042', md5('u-ada')::uuid, 'Ada Nwankwo', 'Wuse, Abuja', md5('f-ruth')::uuid, 32000, 'confirmed', 'delivery', 'Wuse, Abuja', '', now() - interval '4200 minutes', now() - interval '4200 minutes');
+values (md5('o-2042')::uuid, 'HV-2042', md5('u-ngozi')::uuid, 'Ngozi Eze', 'Marian, Calabar', md5('f-ekpo')::uuid, 104000, 'confirmed', 'collection', 'Calabar hub, Marian Market', '', now() - interval '1080 minutes', now() - interval '1080 minutes');
+insert into public.orders (id, code, household_id, household_name, household_location, farmer_id, total_amount, status, fulfilment, fulfilment_detail, note, created_at, updated_at)
+values (md5('o-2043')::uuid, 'HV-2043', md5('u-ada')::uuid, 'Ada Nwankwo', 'Wuse, Abuja', md5('f-ruth')::uuid, 32000, 'confirmed', 'delivery', 'Wuse, Abuja', '', now() - interval '4200 minutes', now() - interval '4200 minutes');
 insert into public.order_items (id, order_id, harvest_id, quantity, unit_price) values (md5('oi-2031')::uuid, md5('o-2031')::uuid, md5('h-rice')::uuid, 1, 48000);
 insert into public.order_items (id, order_id, harvest_id, quantity, unit_price) values (md5('oi-2032')::uuid, md5('o-2032')::uuid, md5('h-rice')::uuid, 2, 48000);
 insert into public.order_items (id, order_id, harvest_id, quantity, unit_price) values (md5('oi-2033')::uuid, md5('o-2033')::uuid, md5('h-rice')::uuid, 3, 48000);
@@ -132,7 +143,8 @@ insert into public.order_items (id, order_id, harvest_id, quantity, unit_price) 
 insert into public.order_items (id, order_id, harvest_id, quantity, unit_price) values (md5('oi-2039')::uuid, md5('o-2039')::uuid, md5('h-tomato')::uuid, 4, 22500);
 insert into public.order_items (id, order_id, harvest_id, quantity, unit_price) values (md5('oi-2040')::uuid, md5('o-2040')::uuid, md5('h-pepper-mix')::uuid, 2, 25000);
 insert into public.order_items (id, order_id, harvest_id, quantity, unit_price) values (md5('oi-2041')::uuid, md5('o-2041')::uuid, md5('h-pepper-mix')::uuid, 4, 25000);
-insert into public.order_items (id, order_id, harvest_id, quantity, unit_price) values (md5('oi-2042')::uuid, md5('o-2042')::uuid, md5('h-atarodo')::uuid, 1, 32000);
+insert into public.order_items (id, order_id, harvest_id, quantity, unit_price) values (md5('oi-2042')::uuid, md5('o-2042')::uuid, md5('h-ogoja-rice')::uuid, 2, 52000);
+insert into public.order_items (id, order_id, harvest_id, quantity, unit_price) values (md5('oi-2043')::uuid, md5('o-2043')::uuid, md5('h-atarodo')::uuid, 1, 32000);
 insert into public.order_events (id, order_id, status, created_at) values (md5('e-2031-0')::uuid, md5('o-2031')::uuid, 'reserved', now() - interval '8640 minutes');
 insert into public.order_events (id, order_id, status, created_at) values (md5('e-2031-1')::uuid, md5('o-2031')::uuid, 'confirmed', now() - interval '8280 minutes');
 insert into public.order_events (id, order_id, status, created_at) values (md5('e-2031-2')::uuid, md5('o-2031')::uuid, 'harvesting', now() - interval '7920 minutes');
@@ -157,8 +169,10 @@ insert into public.order_events (id, order_id, status, created_at) values (md5('
 insert into public.order_events (id, order_id, status, created_at) values (md5('e-2040-0')::uuid, md5('o-2040')::uuid, 'reserved', now() - interval '1680 minutes');
 insert into public.order_events (id, order_id, status, created_at) values (md5('e-2040-1')::uuid, md5('o-2040')::uuid, 'confirmed', now() - interval '1400 minutes');
 insert into public.order_events (id, order_id, status, created_at) values (md5('e-2041-0')::uuid, md5('o-2041')::uuid, 'reserved', now() - interval '300 minutes');
-insert into public.order_events (id, order_id, status, created_at) values (md5('e-2042-0')::uuid, md5('o-2042')::uuid, 'reserved', now() - interval '4200 minutes');
-insert into public.order_events (id, order_id, status, created_at) values (md5('e-2042-1')::uuid, md5('o-2042')::uuid, 'confirmed', now() - interval '3840 minutes');
+insert into public.order_events (id, order_id, status, created_at) values (md5('e-2042-0')::uuid, md5('o-2042')::uuid, 'reserved', now() - interval '1080 minutes');
+insert into public.order_events (id, order_id, status, created_at) values (md5('e-2042-1')::uuid, md5('o-2042')::uuid, 'confirmed', now() - interval '900 minutes');
+insert into public.order_events (id, order_id, status, created_at) values (md5('e-2043-0')::uuid, md5('o-2043')::uuid, 'reserved', now() - interval '4200 minutes');
+insert into public.order_events (id, order_id, status, created_at) values (md5('e-2043-1')::uuid, md5('o-2043')::uuid, 'confirmed', now() - interval '3840 minutes');
 insert into public.payments (id, order_id, amount, status) values (md5('p-2031')::uuid, md5('o-2031')::uuid, 48000, 'not_collected_demo');
 insert into public.payments (id, order_id, amount, status) values (md5('p-2032')::uuid, md5('o-2032')::uuid, 96000, 'not_collected_demo');
 insert into public.payments (id, order_id, amount, status) values (md5('p-2033')::uuid, md5('o-2033')::uuid, 144000, 'not_collected_demo');
@@ -170,7 +184,8 @@ insert into public.payments (id, order_id, amount, status) values (md5('p-2038')
 insert into public.payments (id, order_id, amount, status) values (md5('p-2039')::uuid, md5('o-2039')::uuid, 90000, 'not_collected_demo');
 insert into public.payments (id, order_id, amount, status) values (md5('p-2040')::uuid, md5('o-2040')::uuid, 50000, 'not_collected_demo');
 insert into public.payments (id, order_id, amount, status) values (md5('p-2041')::uuid, md5('o-2041')::uuid, 100000, 'not_collected_demo');
-insert into public.payments (id, order_id, amount, status) values (md5('p-2042')::uuid, md5('o-2042')::uuid, 32000, 'not_collected_demo');
+insert into public.payments (id, order_id, amount, status) values (md5('p-2042')::uuid, md5('o-2042')::uuid, 104000, 'not_collected_demo');
+insert into public.payments (id, order_id, amount, status) values (md5('p-2043')::uuid, md5('o-2043')::uuid, 32000, 'not_collected_demo');
 insert into public.baskets (id, household_id, name, target_amount, funded_amount, status, created_at) values (md5('b-adaeze')::uuid, md5('u-adaeze')::uuid, 'January family food plan', 250000, 0, 'active', now() - interval '10080 minutes');
 insert into public.basket_items (id, basket_id, harvest_id, name, quantity, unit_price) values (md5('bi-1')::uuid, md5('b-adaeze')::uuid, md5('h-yam')::uuid, 'Benue white yam', 1, 38000);
 insert into public.basket_items (id, basket_id, harvest_id, name, quantity, unit_price) values (md5('bi-2')::uuid, md5('b-adaeze')::uuid, md5('h-beans')::uuid, 'Honey beans (oloyin)', 1, 85000);

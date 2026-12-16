@@ -125,7 +125,7 @@ export default function HarvestDetail() {
                     {COLLECTION_HUBS.map((h) => <option key={h}>{h}</option>)}
                   </select>
                 ) : (
-                  <input value={address} onChange={(e) => setAddress(e.target.value)} placeholder="Delivery address, e.g. 12 Admiralty Way, Lekki" className={cx(inputClass, 'mt-3')} aria-label="Delivery address" />
+                  <input value={address} onChange={(e) => setAddress(e.target.value)} placeholder="Delivery address, e.g. 14 Marian Road, Calabar" className={cx(inputClass, 'mt-3')} aria-label="Delivery address" />
                 )}
               </div>
 
